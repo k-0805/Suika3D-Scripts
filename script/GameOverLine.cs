@@ -10,7 +10,7 @@ public class GameOverLine : MonoBehaviour
 
 	private void OnTriggerStay(Collider other)
 	{
-		if (!other.CompareTag("Ball"))
+		if (!other.CompareTag("fruit"))
 			return;
 
 		if (!stayTimers.ContainsKey(other))
