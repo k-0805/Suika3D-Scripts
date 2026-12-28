@@ -20,7 +20,8 @@ https://unityroom.com/games/suika3d
 - `GameOverLine.cs`：`Dictionary<Collider, float>` を用いてライン内に滞留している各フルーツの滞在時間を個別に計測し、一定時間以上留まった場合にゲームオーバーを通知
 - `DeadZone.cs`：場外などのトリガー領域へのフルーツ（`fruit` タグ）進入を検知し、`GameManager` にゲームオーバーを通知
 - `DropPredictor.cs`：生成位置から真下への `Physics.Raycast`（`LayerMask` 指定）により落下地点を算出し、着弾予測マーカーの位置を更新
-
+- `bowlboxcollidergenerator`：ボウルの形状に併せたコライダーの設定、生成用スクリプト。web版のbuildに合わせて作成
+  
 ### カメラ・オーディオ関連
 - `CameraRigRotate.cs`：キーボードおよびマウスドラッグによるカメラの上下左右回転制御。縦角度に応じたカメラ位置の自動補間（`InverseLerp` / `Lerp`）と視点リセット機能を搭載
 - `AudioManager.cs`：シングルトンによるBGM・SEの一元管理。`Coroutine` を用いたBGMのクロスフェード切り替え・遅延再生・音量制御を実装
