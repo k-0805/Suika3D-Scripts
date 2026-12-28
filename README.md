@@ -1,6 +1,6 @@
 # Suika3D-Scripts
 Unity 3D落ちもの合体パズル「スイカ3D」の自作C#スクリプトです。
-
+https://unityroom.com/games/suika3d
 - **制作期間**：2026年9月〜11月（約3ヶ月）
 - **使用環境**：Unity 6000.6.3f1 / C# / Blender
 - **担当範囲**：個人制作（企画・プログラム・レベルデザイン・演出・3Dモデル制作）
